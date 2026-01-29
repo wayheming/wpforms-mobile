@@ -1,0 +1,53 @@
+{
+    "forms": [
+        {
+            "id": 316,
+            "title": "Simple Contact Form",
+            "status": "publish",
+            "created": "2026-01-27 15:22:12",
+            "modified": "2026-01-27 15:22:39",
+            "author": 1
+        },
+        {
+            "id": 309,
+            "title": "Simple Contact Form",
+            "status": "publish",
+            "created": "2026-01-20 13:24:49",
+            "modified": "2026-01-21 14:20:37",
+            "author": 1
+        },
+        {
+            "id": 306,
+            "title": "Simple Contact Form",
+            "status": "publish",
+            "created": "2026-01-20 13:16:11",
+            "modified": "2026-01-20 13:16:41",
+            "author": 1
+        },
+        {
+            "id": 287,
+            "title": "Simple Contact Form",
+            "status": "publish",
+            "created": "2025-11-17 11:02:30",
+            "modified": "2025-11-17 11:04:05",
+            "author": 1
+        },
+        {
+            "id": 276,
+            "title": "Simple Contact Form",
+            "status": "publish",
+            "created": "2025-11-03 20:04:16",
+            "modified": "2025-11-07 13:51:42",
+            "author": 1
+        },
+        {
+            "id": 166,
+            "title": "Simple Contact Form",
+            "status": "publish",
+            "created": "2025-10-14 10:48:43",
+            "modified": "2026-01-27 18:37:55",
+            "author": 1
+        }
+    ],
+    "total": "6"
+}

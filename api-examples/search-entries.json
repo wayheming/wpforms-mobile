@@ -1,0 +1,76 @@
+{
+    "entries": [
+        {
+            "id": 230,
+            "form_id": 166,
+            "date": "2026-01-27 19:53:49",
+            "status": "",
+            "viewed": false,
+            "starred": false,
+            "fields": [
+                {
+                    "id": 1,
+                    "name": "Name",
+                    "value": "Officia commodi veli Aliquid et quia reic",
+                    "type": "name"
+                },
+                {
+                    "id": 2,
+                    "name": "Email",
+                    "value": "gikumidody@mailinator.com",
+                    "type": "email"
+                },
+                {
+                    "id": 3,
+                    "name": "Comment or Message",
+                    "value": "Cum laborum Quas eo",
+                    "type": "textarea"
+                },
+                {
+                    "id": 4,
+                    "name": "Website / URL",
+                    "value": "https://www.mijizy.co",
+                    "type": "url"
+                }
+            ]
+        },
+        {
+            "id": 229,
+            "form_id": 166,
+            "date": "2026-01-27 18:55:31",
+            "status": "",
+            "viewed": false,
+            "starred": false,
+            "fields": [
+                {
+                    "id": 1,
+                    "name": "Name",
+                    "value": "Quaerat autem conseq Facilis iusto numqua",
+                    "type": "name"
+                },
+                {
+                    "id": 2,
+                    "name": "Email",
+                    "value": "gajug@mailinator.com",
+                    "type": "email"
+                },
+                {
+                    "id": 3,
+                    "name": "Comment or Message",
+                    "value": "Nihil voluptate earu",
+                    "type": "textarea"
+                },
+                {
+                    "id": 4,
+                    "name": "Website / URL",
+                    "value": "https://www.wihabumese.me.uk",
+                    "type": "url"
+                }
+            ]
+        }
+    ],
+    "total": 21,
+    "total_pages": 5,
+    "page": 1,
+    "limit": 5
+}
